@@ -35,7 +35,7 @@
 * [pnpm](https://pnpm.io/)
 
 ### Lint
-暂时可以直接使用 https://github.com/Byzanteam/jet-linter 项目的配置
+暂时可以直接使用 https://github.com/GreenNerd/jet-linter 项目的配置
 * Eslint
 * Prettier
 * Commitlint
