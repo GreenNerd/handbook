@@ -9,10 +9,10 @@
 
 ## 前端项目 Lint 工具通用配置
 
-详情: https://github.com/Byzanteam/jet-linter
+详情: https://github.com/GreenNerd/jet-linter
 
 ## 前端开发项目模版
 
 > 使用 Vite + Vue3 + TS 的项目开发模版
 
-详情: https://github.com/Byzanteam/jet-scaffolds
+详情: https://github.com/GreenNerd/jet-scaffolds
